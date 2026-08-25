@@ -1,0 +1,51 @@
+{
+  "users": [
+    {
+      "id": "1786888340798",
+      "name": "Nirmal Sharma",
+      "email": "nikkx2921@gmail.com",
+      "passwordHash": "$2a$12$I1m04Ez.IfPUcpIb0PGDZOjT4nJBEEluXHUyI40GaY133f5drEfu2",
+      "createdAt": "2026-08-16T13:52:21.457Z"
+    }
+  ],
+  "payments": [],
+  "wallets": [
+    {
+      "userId": "1786888340798",
+      "balance": 0
+    }
+  ],
+  "orders": [],
+  "services": [
+    {
+      "id": "content-basic",
+      "name": "Social Content Starter",
+      "price": 499,
+      "desc": "Content ideas, captions and hashtag suggestions"
+    },
+    {
+      "id": "content-pro",
+      "name": "Social Content Pro",
+      "price": 999,
+      "desc": "Content plan, captions and publishing calendar"
+    },
+    {
+      "id": "analytics",
+      "name": "Social Analytics Report",
+      "price": 299,
+      "desc": "Performance report and actionable recommendations"
+    },
+    {
+      "id": "strategy",
+      "name": "Social Media Strategy",
+      "price": 1499,
+      "desc": "Profile audit, audience strategy and 30-day plan"
+    },
+    {
+      "id": "scheduling",
+      "name": "Content Scheduling Setup",
+      "price": 799,
+      "desc": "Set up official API-based publishing workflows"
+    }
+  ]
+}
